@@ -1,3 +1,15 @@
+<h1 align="center">🚀 Anas</h1>
+<h3 align="center">Full Stack MERN Developer | DSA Enthusiast | AI Explorer</h3>
+
+<p align="center">
+📍 New Delhi, India | 💻 Building Scalable Web Apps <br>
+🔥 250+ DSA Problems Solved | ⚡ Real-Time App Developer
+</p>
+
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Full+Stack+MERN+Developer;React+%7C+Node+%7C+MongoDB;DSA+%2B+Problem+Solving;Building+Real+World+Projects🚀;AI+Based+Systems+Developer" />
+</p>
+
 ---
 
 ## 🧠 About Me
@@ -22,15 +34,33 @@ const anas = {
 
 ## 🌐 Connect With Me
 
+<p align="center">
+<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"></a>
+<a href="https://github.com/Anas-Saifi7"><img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"></a>
+<a href="https://leetcode.com/u/anaskhan7668014201/"><img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode"></a>
+</p>
+
 ---
 
 ## 🛠️ Tech Stack
 
 ### 💻 Languages & Frameworks
 
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,js,react,nodejs,express,html,css" />
+</p>
+
 ### 🗄️ Databases & Cloud
 
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" />
+</p>
+
 ### ⚙️ Tools & Platforms
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify" />
+</p>
 
 ---
 
@@ -48,7 +78,7 @@ const anas = {
 * CRUD operations with optimized MongoDB queries
 * Improved performance by 20%
 
-### 🤖 AI Smart Task Manager 
+### 🤖 AI Smart Task Manager
 
 * AI-based task automation system
 * Real-time collaboration (Socket.IO)
@@ -57,6 +87,18 @@ const anas = {
 ---
 
 ## 📊 GitHub Analytics
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Anas-Saifi7&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Anas-Saifi7&theme=tokyonight" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anas-Saifi7&layout=compact&theme=tokyonight" />
+</p>
 
 ---
 
@@ -89,6 +131,10 @@ Improving:
 
 ## 🏆 GitHub Trophies
 
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=Anas-Saifi7&theme=radical" />
+</p>
+
 ---
 
 ## 💬 Dev Quote
@@ -104,3 +150,7 @@ Improving:
 * 💡 Love building impactful solutions
 
 ---
+
+<p align="center">
+🔥 <b>Where Logic Meets Creativity</b> 🔥
+</p>
