@@ -10,8 +10,6 @@
 <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Full+Stack+MERN+Developer;React+%7C+Node+%7C+MongoDB;DSA+%2B+Problem+Solving;Building+Real+World+Projects🚀;AI+Based+Systems+Developer" />
 </p>
 
----
-
 ## 🧠 About Me
 
 ```js
@@ -28,9 +26,6 @@ const anas = {
   currentFocus: ["AI Integration", "System Design", "Scalable Apps"],
   motto: "Build. Break. Learn. Repeat."
 };
-```
-
----
 
 ## 🌐 Connect With Me
 
@@ -39,8 +34,6 @@ const anas = {
 <a href="https://github.com/Anas-Saifi7"><img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"></a>
 <a href="https://leetcode.com/u/anaskhan7668014201/"><img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode"></a>
 </p>
-
----
 
 ## 🛠️ Tech Stack
 
@@ -62,29 +55,32 @@ const anas = {
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify" />
 </p>
 
----
-
 ## 🚀 Featured Projects
 
-### 🏥 Smart Attendance System (Real-Time)
+### 1. Office Attendance Management System
+- Developed an office attendance management system for tracking employee attendance.
+- Implemented employee management and attendance record management.
+- Added role-based authentication and REST API integration.
+- Built the application with a focus on efficient attendance tracking.
 
-* QR-based attendance with role-based authentication
-* Built REST APIs + JWT Authentication
-* Real-time updates using Socket.IO
+### 2. AI Smart Task Manager
+- Developed an AI-powered task management application.
+- Implemented real-time collaboration using Socket.IO.
+- Working on smart task suggestions and Hindi-to-English AI features.
+- Focused on improving task organization and productivity.
+- 
+### 3. E-Commerce Website
+- Developed a full-stack e-commerce platform with a responsive user interface.
+- Implemented product browsing, shopping cart, and order management.
+- Integrated **Razorpay Payment Gateway** for secure online payments.
+- Developed backend APIs and database management using MongoDB.
 
-### 🌍 Wanderlust – Travel Platform
-
-* Full-stack travel booking platform
-* CRUD operations with optimized MongoDB queries
-* Improved performance by 20%
-
-### 🤖 AI Smart Task Manager
-
-* AI-based task automation system
-* Real-time collaboration (Socket.IO)
-* Planned: Smart suggestions + Hindi → English AI
-
----
+### 4. MOLOG – Multi-Branch Billing Software
+- Developing a multi-branch retail billing and POS management system.
+- Managing multiple branches, billing counters, products, and inventory.
+- Implementing dynamic Role-Based Access Control (RBAC) and branch-wise data isolation.
+- Working on barcode scanning, stock management, and sales reports.
+- Building the application using **React.js, Vite, Tailwind CSS, Node.js, Express.js, and MongoDB**.
 
 ## 📊 GitHub Analytics
 
@@ -100,15 +96,11 @@ const anas = {
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anas-Saifi7&layout=compact&theme=tokyonight" />
 </p>
 
----
-
 ## 🧠 DSA & Achievements
 
 * 🧩 Solved **250+ DSA Problems** on LeetCode
 * 🏆 HackerRank Certified (Java + Problem Solving)
 * 💡 Strong in OOP, Data Structures & Algorithms
-
----
 
 ## 🎯 Current Focus
 
@@ -125,9 +117,6 @@ Building:
 Improving:
   - Clean Code
   - Performance Optimization
-```
-
----
 
 ## 🏆 GitHub Trophies
 
@@ -135,21 +124,15 @@ Improving:
 <img src="https://github-profile-trophy.vercel.app/?username=Anas-Saifi7&theme=radical" />
 </p>
 
----
-
 ## 💬 Dev Quote
 
 > "First, solve the problem. Then, write the code." 🚀
-
----
 
 ## 🤝 Let's Collaborate
 
 * 🚀 Open for Full Stack Projects
 * 🤝 Looking for Internship / Opportunities
 * 💡 Love building impactful solutions
-
----
 
 <p align="center">
 🔥 <b>Where Logic Meets Creativity</b> 🔥
